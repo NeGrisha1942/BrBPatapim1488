@@ -1,0 +1,141 @@
+* {
+    background-color: black;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: black;
+    color: white;
+    /* height: 90px; */
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 32px;
+}
+
+.logo {
+    height: 31px;
+    width: 128px;
+}
+
+.header_nav {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nav_list {
+    list-style: none;
+    /* убрать маркеры списка */
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    /* выровнять элементы по центру по вертикали */
+}
+
+.nav_link {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 6px 8px;
+}
+
+.header_btn {
+    background: white;
+    border: none;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.hero_section {
+    background:
+
+     url('https://i.ibb.co/DfPXkGx6/495dcecb-9699-408f-8309-05cca9fb48aa.png') no-repeat center / cover;
+
+    height: 716px;
+    width: 100%;
+    position: relative;
+    color: white;
+}
+
+.main_content {
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    /* центрирование по горизонтали от  пэрэнта*/
+
+
+    max-width: 600px;
+    /*для читабельностти что б текст  не растягивался на всю ширину*/
+    text-align: center;
+    padding: 30px 40px;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.main_content h1 {
+    font-size: 3.5em;
+    /*увилечение в разы(еm)*/
+    font-weight: 700;
+    bottom: 100px;
+}
+
+.subtitle {
+    font-size: 0.9em;
+    letter-spacing: 3px;
+    /*интерввал между так называемыми буквами*/
+    opacity: 0.8;
+    /*отвечает  за прозрачность*/
+    text-transform: uppercase;
+    /*букввы капсом*/
+}
+
+.description {
+    text-align: center;
+    line-height: 1.6;
+    /*интерввал между строкамии(без смысла(двойного))*/
+    opacity: 0.9;
+    /*не гастер текст*/
+}
+
+.info_foot2 {
+    display: flex;
+    text-align: center;
+    font-size: 11px;
+    gap: 20px;
+    padding-right: 40px;
+}
+
+.mini_icons {
+    height: 16px;
+    margin-right: 4px;
+    /* Отступ между иконкой и текстом */
+}
+
+.mcr_page2 {
+    background-color: black;
+    width: 1440px;
+    height: 1558px;
+    top: 800px;
+}
+
+.dark_section {
+    color: white;
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    /* центрирование по горизонтали от  пэрэнта*/
+
+    bottom: -350px;
+    max-width: 600px;
+    text-align: center;
+    padding: 30px 40px;
+}
